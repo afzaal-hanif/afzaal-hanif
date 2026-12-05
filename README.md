@@ -31,11 +31,11 @@ and learning in public, one commit at a time.
 
 ---
 
-### 📦 Recent projects
+### 📦 Projects
 
 | Project | What it shows |
 |---|---|
-| [graz-biryani-house](https://github.com/afzaal-hanif/graz-biryani-house) | My first custom Docker image: a static site served by nginx, built from my own Dockerfile |
+| [dockerized-portfolio-site](https://github.com/afzaal-hanif/dockerized-portfolio-site) | My portfolio page as a custom Docker image served by nginx. Growing it step by step with CI/CD, Kubernetes and Azure |
 
 ---
 
